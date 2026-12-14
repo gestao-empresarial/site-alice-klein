@@ -215,10 +215,12 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
 .bar-in b{font-size:clamp(26px,3.4vw,38px)!important}
 .wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
 .win{background:var(--bg3);border:1px solid rgba(187,159,6,.45);border-radius:4px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column}
-.big{display:block;font-size:clamp(56px,8vw,88px);font-weight:800;line-height:.95;color:var(--gold2);letter-spacing:-.02em;white-space:nowrap}
+.win{container-type:inline-size}
+.big small{font-size:.42em;font-weight:700;vertical-align:.95em;margin-right:.08em}
+.big{display:block;font-size:clamp(44px,19cqi,88px);font-weight:800;line-height:.95;color:var(--gold2);letter-spacing:-.02em;white-space:nowrap}
 .lbl{margin:8px 0 0;font-size:clamp(17px,2vw,20px);font-weight:600;color:var(--ink);text-transform:uppercase;letter-spacing:.02em}
-.story{max-width:none!important;margin:16px 0 20px;font-size:16px;color:var(--soft)}
-.story b{color:var(--ink)}
+.wstory{max-width:none!important;margin:16px 0 20px;font-size:16px;color:var(--soft)}
+.wstory b{color:var(--ink)}
 .win .chart{margin-top:auto}
 .src{margin:14px 0 0;font-size:12px;color:var(--mute)}
 .steps2{display:grid;gap:0;margin-top:auto}
@@ -316,7 +318,7 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
       <article class="win">
         <b class="big">+392%</b>
         <p class="lbl">de receita em 5 meses</p>
-        <p class="story">Clínica odontológica que fechava o mês <b>no prejuízo</b> passou a guardar <b>46% de tudo o que fatura</b>.</p>
+        <p class="wstory">Clínica odontológica que fechava o mês <b>no prejuízo</b> passou a guardar <b>46% de tudo o que fatura</b>.</p>
         <figure class="chart" aria-label="Receita e despesa mensais da clínica, de abril a agosto de 2025">
           <div class="legend"><span class="lr">Receita</span><span class="ld">Despesa</span><span class="ls">Saldo em % da receita</span></div>
           <div class="bars" id="wd-bars"></div>
@@ -325,9 +327,9 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
       </article>
 
       <article class="win">
-        <b class="big">R$ 280 mil</b>
+        <b class="big"><small>R$</small> 280 mil</b>
         <p class="lbl">no 1º ano do consultório próprio</p>
-        <p class="story">A Flávia buscou a Alice para <b>realizar o sonho do consultório próprio</b>. Começou do zero, tomou todas as decisões com o método e fechou o ano com <b>mais de 50% de lucro</b>.</p>
+        <p class="wstory">A Flávia buscou a Alice para <b>realizar o sonho do consultório próprio</b>. Começou do zero, tomou todas as decisões com o método e fechou o ano com <b>mais de 50% de lucro</b>.</p>
         <div class="steps2">
           <div><span>Nov/2025</span>Primeiro atendimento, do zero</div>
           <div><span>Jul/2026</span>Transição de carreira concluída</div>
