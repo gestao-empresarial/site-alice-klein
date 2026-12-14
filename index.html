@@ -426,8 +426,10 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
     <span class="tag">Outras formas de trabalhar juntos</span>
     <h2>Para empresas, <span class="k">equipes e entidades.</span></h2>
     <div class="more">
-      <div class="card"><h3>Palestras e treinamentos</h3><p>Conteúdo prático sobre gestão, finanças e vendas para equipes, associações e eventos empresariais.</p><a class="js-whats" href="#contato">Solicitar proposta →</a></div>
-      <div class="card" id="meu-caixa"><h3>App Meu Caixa</h3><p>O aplicativo de fluxo de caixa que uso com os meus clientes: simples, rápido e feito para quem não tem tempo de planilha.</p><a class="js-whats" data-msg="Olá, Alice! Quero saber mais sobre o app Meu Caixa." href="#contato">Quero conhecer o app →</a></div>
+      <div class="card"><h3>Palestras e treinamentos</h3><p>Conteúdo prático sobre gestão, finanças e vendas para equipes, associações e eventos empresariais.</p><a class="js-whats" data-msg="*PALESTRAS E TREINAMENTOS*
+Olá, Alice! Vim pelo seu site e quero uma proposta de palestra ou treinamento." href="#contato">Solicitar proposta →</a></div>
+      <div class="card" id="meu-caixa"><h3>App Meu Caixa</h3><p>O aplicativo de fluxo de caixa que uso com os meus clientes: simples, rápido e feito para quem não tem tempo de planilha.</p><a class="js-whats" data-msg="*APP MEU CAIXA*
+Olá, Alice! Vim pelo seu site e quero conhecer o app Meu Caixa." href="#contato">Quero conhecer o app →</a></div>
     </div>
   </div>
 </section>
@@ -480,7 +482,7 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
   const waLink = msg => MOBILE
     ? 'https://wa.me/' + WHATS + '?text=' + encodeURIComponent(msg)
     : 'https://web.whatsapp.com/send?phone=' + WHATS + '&text=' + encodeURIComponent(msg);
-  const base = 'Olá, Alice! Vim pelo Instagram e quero saber mais sobre o diagnóstico da minha empresa.';
+  const base = '*DIAGNÓSTICO DA EMPRESA*\nOlá, Alice! Vim pelo seu site e quero saber mais sobre o diagnóstico da minha empresa.';
   for (const a of document.querySelectorAll('.js-whats')) {
     const msg = a.dataset.msg || base;
     a.href = WHATS ? waLink(msg) : IG;
@@ -517,7 +519,7 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
     const ok = ['nome','empresa','cidade','faturamento','desafio'].every(k => (d[k] || '').trim());
     err.hidden = ok;
     if (!ok) return;
-    const msg = 'Olá, Alice! Vim pelo Instagram e quero o diagnóstico da minha empresa.\n\n' +
+    const msg = '*DIAGNÓSTICO DA EMPRESA*\nOlá, Alice! Vim pelo seu site e quero o diagnóstico da minha empresa.\n\n' +
       'Nome: ' + d.nome.trim() + '\nEmpresa/segmento: ' + d.empresa.trim() + '\nCidade: ' + d.cidade.trim() +
       '\nFaturamento mensal: ' + d.faturamento + '\nMaior desafio: ' + d.desafio;
     wa.href = waLink(msg);
