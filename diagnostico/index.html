@@ -276,8 +276,10 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
       <label class="sr" for="f-nome">Nome</label><input id="f-nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
       <label class="sr" for="f-emp">Empresa e segmento</label><input id="f-emp" name="empresa" placeholder="Empresa e segmento" required>
       <label class="sr" for="f-cid">Cidade</label><input id="f-cid" name="cidade" placeholder="Cidade" autocomplete="address-level2" required>
+      <label class="sr" for="f-fat">Faturamento mensal</label>
+      <select id="f-fat" name="faturamento" required><option value="">Faturamento mensal atual</option><option>Até R$ 30 mil</option><option>De R$ 30 mil a R$ 100 mil</option><option>De R$ 100 mil a R$ 300 mil</option><option>Acima de R$ 300 mil</option></select>
       <button type="submit" class="btn main"><span>Quero fazer o diagnóstico</span><span class="ar" aria-hidden="true">→</span></button>
-      <p class="err" id="f-err" role="alert" hidden>Preencha os três campos para continuar.</p>
+      <p class="err" id="f-err" role="alert" hidden>Preencha todos os campos para continuar.</p>
       <p class="conf">Suas informações são confidenciais.</p>
       <div class="done" id="f-done" hidden>
         <p><b>Pronto!</b> Toque no botão abaixo para enviar seus dados pelo WhatsApp. Eu respondo pessoalmente.</p>
@@ -316,11 +318,11 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
   form.addEventListener('submit', e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(form));
-    const ok = ['nome','empresa','cidade'].every(k => (d[k] || '').trim());
+    const ok = ['nome','empresa','cidade','faturamento'].every(k => (d[k] || '').trim());
     err.hidden = ok;
     if (!ok) return;
     const msg = '*DIAGNÓSTICO DA EMPRESA*\nOlá, Alice! Vim pela página do diagnóstico e quero fazer o diagnóstico da minha empresa.\n\n' +
-      'Nome: ' + d.nome.trim() + '\nEmpresa/segmento: ' + d.empresa.trim() + '\nCidade: ' + d.cidade.trim();
+      'Nome: ' + d.nome.trim() + '\nEmpresa/segmento: ' + d.empresa.trim() + '\nCidade: ' + d.cidade.trim() + '\nFaturamento mensal: ' + d.faturamento;
     wa.href = waLink(msg);
     done.hidden = false;
     wa.focus();
