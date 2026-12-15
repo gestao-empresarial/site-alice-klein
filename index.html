@@ -482,7 +482,7 @@ Olá, Alice! Vim pelo seu site e quero conhecer o app Meu Caixa." href="#contato
   const waLink = msg => MOBILE
     ? 'https://wa.me/' + WHATS + '?text=' + encodeURIComponent(msg)
     : 'https://web.whatsapp.com/send?phone=' + WHATS + '&text=' + encodeURIComponent(msg);
-  const base = '*DIAGNÓSTICO DA EMPRESA*\nOlá, Alice! Vim pelo seu site e quero saber mais sobre o diagnóstico da minha empresa.';
+  const base = '*DIAGNÓSTICO EMPRESARIAL*\nOlá, Alice! Vim pelo seu site e quero saber mais sobre o diagnóstico da minha empresa.';
   for (const a of document.querySelectorAll('.js-whats')) {
     const msg = a.dataset.msg || base;
     a.href = WHATS ? waLink(msg) : IG;
@@ -519,7 +519,7 @@ Olá, Alice! Vim pelo seu site e quero conhecer o app Meu Caixa." href="#contato
     const ok = ['nome','empresa','cidade','faturamento','desafio'].every(k => (d[k] || '').trim());
     err.hidden = ok;
     if (!ok) return;
-    const msg = '*DIAGNÓSTICO DA EMPRESA*\nOlá, Alice! Vim pelo seu site e quero o diagnóstico da minha empresa.\n\n' +
+    const msg = '*DIAGNÓSTICO EMPRESARIAL*\nOlá, Alice! Vim pelo seu site e quero o diagnóstico da minha empresa.\n\n' +
       'Nome: ' + d.nome.trim() + '\nEmpresa/segmento: ' + d.empresa.trim() + '\nCidade: ' + d.cidade.trim() +
       '\nFaturamento mensal: ' + d.faturamento + '\nMaior desafio: ' + d.desafio;
     wa.href = waLink(msg);

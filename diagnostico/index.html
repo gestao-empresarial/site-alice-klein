@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diagnóstico da empresa | Alice Klein</title>
+<title>Diagnóstico empresarial | Alice Klein</title>
 <meta name="description" content="Saiba onde sua empresa está e por onde começar. Deixe seus dados para fazer o diagnóstico do seu negócio com a Alice Klein.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -268,7 +268,7 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
 
 <section class="band" style="padding-top:clamp(28px,4vw,48px)">
   <div class="dg">
-    <span class="tag">Diagnóstico da empresa</span>
+    <span class="tag">Diagnóstico empresarial</span>
     <h1>Saiba onde sua empresa está. <span class="k">E por onde começar.</span></h1>
     <p class="lead">Deixe seus dados abaixo. Eu entro em contato para fazermos juntos o diagnóstico do seu negócio por inteiro, com números.</p>
     <form class="apply" id="aplicar" novalidate>
@@ -321,7 +321,7 @@ h3.ct{font-size:clamp(20px,2.4vw,26px);font-weight:800;margin-bottom:12px}
     const ok = ['nome','empresa','cidade','faturamento'].every(k => (d[k] || '').trim());
     err.hidden = ok;
     if (!ok) return;
-    const msg = '*DIAGNÓSTICO DA EMPRESA*\nOlá, Alice! Vim pela página do diagnóstico e quero fazer o diagnóstico da minha empresa.\n\n' +
+    const msg = '*DIAGNÓSTICO EMPRESARIAL*\nOlá, Alice! Vim pela página do diagnóstico e quero fazer o diagnóstico da minha empresa.\n\n' +
       'Nome: ' + d.nome.trim() + '\nEmpresa/segmento: ' + d.empresa.trim() + '\nCidade: ' + d.cidade.trim() + '\nFaturamento mensal: ' + d.faturamento;
     wa.href = waLink(msg);
     done.hidden = false;
